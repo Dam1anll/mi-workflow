@@ -1,0 +1,1 @@
+print("¡Hola desde un script de Python en GitHub Actions!")
